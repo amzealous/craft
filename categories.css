@@ -1,0 +1,823 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 400;
+  
+
+}
+a{
+  text-decoration: none;
+}
+h4{
+  padding-top: 10px;
+}
+
+#top{
+    background-color: black;
+    width: 100%;
+    height: 40px;
+    position: fixed;
+    top: 60px;
+}
+#get{
+    color: aliceblue;
+    text-align: center;
+    
+}
+#get:hover{
+    color: red;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    position:fixed;
+   background-color:rgb(222, 232, 206);
+   width: 100%;
+    height: 60px;
+  z-index: 999;
+}
+#colo{
+  background-color: rgb(251, 243, 213);
+}
+
+/* From Uiverse.io by felipesntr */ 
+button {
+ font-size: 13px;
+ position: relative;
+ margin: auto;
+ padding: 1em 2.5em 1em 2.5em;
+ border: none;
+ background: #fff;
+ transition: all 0.1s linear;
+ box-shadow: 0 0.4em 1em rgba(0, 0, 0, 0.1);
+}
+
+button:active {
+ transform: scale(0.95);
+}
+
+button span {
+ color: #464646;
+}
+
+button .border {
+ position: absolute;
+ border: 0.15em solid #fff;
+ transition: all 0.3s 0.08s linear;
+ top: 50%;
+ left: 50%;
+ width: 9em;
+ height: 3em;
+ transform: translate(-50%, -50%);
+}
+
+button:hover .border {
+ display: block;
+ width: 9.9em;
+ height: 3.7em;
+}
+
+.full-rounded {
+ border-radius: 2em;
+}
+
+#lu{
+  display: flex;
+  margin-left: 50px;
+  justify-content: space-around;
+  list-style: none;
+  padding: 10px;
+}
+#il{
+  padding-left: 20px;
+}
+
+/* From Uiverse.io by LightAndy1 */ 
+.group {
+  display: flex;
+  line-height: 28px;
+  align-items: center;
+  position: relative;
+  max-width: 190px;
+}
+
+.input {
+  font-family: "Montserrat", sans-serif;
+  width: 100%;
+  height: 45px;
+  padding-left: 2.5rem;
+  box-shadow: 0 0 0 1.5px #66ad7751, 0 0 25px -17px #000;
+  border: 0;
+  border-radius: 12px;
+  background-color: #f8f3f3;
+  outline: none;
+  color: #dcdce4;
+  transition: all 0.25s cubic-bezier(0.19, 1, 0.22, 1);
+  cursor: text;
+  z-index: 90;
+}
+
+.input::placeholder {
+  color: #bdbecb;
+}
+
+.input:hover {
+  box-shadow: 0 0 0 2.5px #2f303d, 0px 0px 25px -15px #000;
+}
+
+.input:active {
+  transform: scale(0.95);
+}
+
+.input:focus {
+  box-shadow: 0 0 0 2.5px #2f303d;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  fill: #bdbecb;
+  width: 1rem;
+  height: 1rem;
+  pointer-events: none;
+  z-index: 1;
+}
+#banner{
+ position: relative;
+ left: 80px;
+ top: 100px;
+}
+#heading{
+  background-color: #000;
+  height: 200px;
+  width: 100px;
+}
+h1{
+    text-align: center;
+    font-family: "Silkscreen", sans-serif;
+}
+
+.row{
+   width: 100%;
+    height: 370px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.col{
+   padding: 20px;
+   justify-content: space-around;
+   align-items: center;
+}
+
+
+
+
+/* From Uiverse.io by alexruix */ 
+.card1 {
+ width: 190px;
+ height: 254px;
+ border-radius: 20px;
+ background: #f5f5f5;
+ position: relative;
+ padding: 1.8rem;
+ border: 2px solid #c3c6ce;
+ transition: 0.5s ease-out;
+ overflow: visible;
+ background-image: url(https://tse2.mm.bing.net/th/id/OIP.DV9RQTTx9JdTaKGU9opYQwHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+
+.card-details {
+ color: rgb(255, 255, 255);
+ height: 100%;
+ gap: .5em;
+ display: grid;
+ place-content: center;
+}
+
+.card-button {
+ transform: translate(-50%, 125%);
+ width: 60%;
+ border-radius: 1rem;
+ border: none;
+ background-color: #008bf8;
+ color: #fff;
+ font-size: 1rem;
+ padding: .5rem 1rem;
+ position: absolute;
+ left: 50%;
+ bottom: 0;
+ opacity: 0;
+ transition: 0.3s ease-out;
+}
+
+.text-body {
+ color: rgb(48, 24, 24);
+}
+
+/*Text*/
+.text-title {
+ font-size: 1.5em;
+ font-weight: bold;
+}
+
+/*Hover*/
+.card1:hover {
+ border-color: #008bf8;
+ box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+
+.card1:hover .card-button {
+ transform: translate(-50%, 50%);
+ opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* From Uiverse.io by alexruix */ 
+.card3 {
+ width: 190px;
+ height: 254px;
+ border-radius: 20px;
+ background: #f5f5f5;
+ position: relative;
+ padding: 1.8rem;
+ border: 2px solid #c3c6ce;
+ transition: 0.5s ease-out;
+ overflow: visible;
+ background-image: url(https://th.bing.com/th/id/R.309b67e43bcbbe3716bab0cbacf8d019?rik=F83gMADimHhRWA&riu=http%3a%2f%2fwww.thedaycollections.com%2fwp-content%2fuploads%2f2017%2f08%2fvbg6.jpg&ehk=QUL20evKErihYrHiE3FVr4IbRYB4D5LyzjPYffUYs20%3d&risl=&pid=ImgRaw&r=0);
+ background-position: center;
+}
+
+.card-details {
+ color: rgb(255, 255, 255);
+ height: 100%;
+ gap: .5em;
+ display: grid;
+ place-content: center;
+}
+
+.card-button {
+ transform: translate(-50%, 125%);
+ width: 60%;
+ border-radius: 1rem;
+ border: none;
+ background-color: #008bf8;
+ color: #fff;
+ font-size: 1rem;
+ padding: .5rem 1rem;
+ position: absolute;
+ left: 50%;
+ bottom: 0;
+ opacity: 0;
+ transition: 0.3s ease-out;
+}
+
+.text-body {
+ color: rgb(48, 24, 24);
+}
+
+/*Text*/
+.text-title {
+ font-size: 1.5em;
+ font-weight: bold;
+}
+
+/*Hover*/
+.card3:hover {
+ border-color: #008bf8;
+ box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+
+.card3:hover .card-button {
+ transform: translate(-50%, 50%);
+ opacity: 1;
+}
+
+
+
+
+
+
+
+/* From Uiverse.io by alexruix */ 
+.card4 {
+ width: 190px;
+ height: 254px;
+ border-radius: 20px;
+ background: #f5f5f5;
+ position: relative;
+ padding: 1.8rem;
+ border: 2px solid #c3c6ce;
+ transition: 0.5s ease-out;
+ overflow: visible;
+ background-image: url(https://th.bing.com/th/id/R.1df6f130162a7e1e13290a47268d23e7?rik=oqikhWhrl%2bEGcg&riu=http%3a%2f%2fs3-us-west-2.amazonaws.com%2fdunndiy.com%2fproject-previews%2fDIY-Tool-Caddy-9756.jpg&ehk=cPZTEqCA%2bGhlUzOGLvNLYVQ%2fQt4tuirUhJTegJcQOJA%3d&risl=&pid=ImgRaw&r=0);
+ background-size: contain;
+ background-repeat:round;
+}
+
+.card-details {
+ color: rgb(255, 255, 255);
+ height: 100%;
+ gap: .5em;
+ display: grid;
+ place-content: center;
+}
+
+.card-button {
+ transform: translate(-50%, 125%);
+ width: 60%;
+ border-radius: 1rem;
+ border: none;
+ background-color: #008bf8;
+ color: #fff;
+ font-size: 1rem;
+ padding: .5rem 1rem;
+ position: absolute;
+ left: 50%;
+ bottom: 0;
+ opacity: 0;
+ transition: 0.3s ease-out;
+}
+
+.text-body {
+ color: rgb(48, 24, 24);
+}
+
+/*Text*/
+.text-title {
+ font-size: 1.5em;
+ font-weight: bold;
+}
+
+/*Hover*/
+.card4:hover {
+ border-color: #008bf8;
+ box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+
+.card4:hover .card-button {
+ transform: translate(-50%, 50%);
+ opacity: 1;
+}
+
+
+
+
+
+
+
+/* From Uiverse.io by alexruix */ 
+.card5 {
+ width: 190px;
+ height: 254px;
+ border-radius: 20px;
+ background: #f5f5f5;
+ position: relative;
+ padding: 1.8rem;
+ border: 2px solid #c3c6ce;
+ transition: 0.5s ease-out;
+ overflow: visible;
+ background-image: url(https://www.diythought.com/wp-content/uploads/2018/11/Untitled-design-7.jpg);
+}
+
+.card-details {
+ color: rgb(255, 255, 255);
+ height: 100%;
+ gap: .5em;
+ display: grid;
+ place-content: center;
+}
+
+.card-button {
+ transform: translate(-50%, 125%);
+ width: 60%;
+ border-radius: 1rem;
+ border: none;
+ background-color: #008bf8;
+ color: #fff;
+ font-size: 1rem;
+ padding: .5rem 1rem;
+ position: absolute;
+ left: 50%;
+ bottom: 0;
+ opacity: 0;
+ transition: 0.3s ease-out;
+}
+
+.text-body {
+ color: rgb(48, 24, 24);
+}
+
+/*Text*/
+.text-title {
+ font-size: 1.5em;
+ font-weight: bold;
+}
+
+/*Hover*/
+.card5:hover {
+ border-color: #008bf8;
+ box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+
+.card5:hover .card-button {
+ transform: translate(-50%, 50%);
+ opacity: 1;
+}
+
+
+
+
+
+
+
+
+/* From Uiverse.io by alexruix */ 
+.card6 {
+ width: 190px;
+ height: 254px;
+ border-radius: 20px;
+ background: #f5f5f5;
+ position: relative;
+ padding: 1.8rem;
+ border: 2px solid #c3c6ce;
+ transition: 0.5s ease-out;
+ overflow: visible;
+ background-image: url(https://tse4.mm.bing.net/th/id/OIP.HuyeVrG-CVIf-iGQUzR8PwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+ background-position: center;
+}
+
+.card-details {
+ color: rgb(255, 255, 255);
+ height: 100%;
+ gap: .5em;
+ display: grid;
+ place-content: center;
+}
+
+.card-button {
+ transform: translate(-50%, 125%);
+ width: 60%;
+ border-radius: 1rem;
+ border: none;
+ background-color: #008bf8;
+ color: #fff;
+ font-size: 1rem;
+ padding: .5rem 1rem;
+ position: absolute;
+ left: 50%;
+ bottom: 0;
+ opacity: 0;
+ transition: 0.3s ease-out;
+}
+
+.text-body {
+ color: rgb(48, 24, 24);
+}
+
+/*Text*/
+.text-title {
+ font-size: 1.5em;
+ font-weight: bold;
+}
+
+/*Hover*/
+.card6:hover {
+ border-color: #008bf8;
+ box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+
+.card6:hover .card-button {
+ transform: translate(-50%, 50%);
+ opacity: 1;
+}
+
+
+
+
+
+
+
+/* From Uiverse.io by alexruix */ 
+.card7 {
+ width: 190px;
+ height: 254px;
+ border-radius: 20px;
+ background: #f5f5f5;
+ position: relative;
+ padding: 1.8rem;
+ border: 2px solid #c3c6ce;
+ transition: 0.5s ease-out;
+ overflow: visible;
+ background-image: url(https://tse3.mm.bing.net/th/id/OIP.12V7HU5qVB-HZ5JL9oI_0QHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+background-position: center;
+}
+
+.card-details {
+ color: rgb(255, 255, 255);
+ height: 100%;
+ gap: .5em;
+ display: grid;
+ place-content: center;
+}
+
+.card-button {
+ transform: translate(-50%, 125%);
+ width: 60%;
+ border-radius: 1rem;
+ border: none;
+ background-color: #008bf8;
+ color: #fff;
+ font-size: 1rem;
+ padding: .5rem 1rem;
+ position: absolute;
+ left: 50%;
+ bottom: 0;
+ opacity: 0;
+ transition: 0.3s ease-out;
+}
+
+.text-body {
+ color: rgb(48, 24, 24);
+}
+
+/*Text*/
+.text-title {
+ font-size: 1.5em;
+ font-weight: bold;
+}
+
+/*Hover*/
+.card7:hover {
+ border-color: #008bf8;
+ box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+
+.card7:hover .card-button {
+ transform: translate(-50%, 50%);
+ opacity: 1;
+}
+
+a{
+  text-decoration: none;
+}
+
+
+
+
+
+
+/* From Uiverse.io by alexruix */ 
+.card8 {
+ width: 190px;
+ height: 254px;
+ border-radius: 20px;
+ background: #f5f5f5;
+ position: relative;
+ padding: 1.8rem;
+ border: 2px solid #c3c6ce;
+ transition: 0.5s ease-out;
+ overflow: visible;
+ background-image: url(https://tse1.mm.bing.net/th/id/OIP.FzkfrNE2qbkPAEeY1SjhmwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+
+.card-details {
+ color: rgb(255, 255, 255);
+ height: 100%;
+ gap: .5em;
+ display: grid;
+ place-content: center;
+}
+
+.card-button {
+ transform: translate(-50%, 125%);
+ width: 60%;
+ border-radius: 1rem;
+ border: none;
+ background-color: #008bf8;
+ color: #fff;
+ font-size: 1rem;
+ padding: .5rem 1rem;
+ position: absolute;
+ left: 50%;
+ bottom: 0;
+ opacity: 0;
+ transition: 0.3s ease-out;
+}
+
+.text-body {
+ color: rgb(48, 24, 24);
+}
+
+/*Text*/
+.text-title {
+ font-size: 1.5em;
+ font-weight: bold;
+}
+
+/*Hover*/
+.card8:hover {
+ border-color: #008bf8;
+ box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+
+.card8:hover .card-button {
+ transform: translate(-50%, 50%);
+ opacity: 1;
+}
+
+
+
+
+
+
+/* From Uiverse.io by alexruix */ 
+.card2 {
+ width: 190px;
+ height: 254px;
+ border-radius: 20px;
+ background: #f5f5f5;
+ position: relative;
+ padding: 1.8rem;
+ border: 2px solid #c3c6ce;
+ transition: 0.5s ease-out;
+ overflow: visible;
+ background-image: url(https://2.bp.blogspot.com/--ULJz8-Rpmo/WoCBi-xkoYI/AAAAAAABSWc/CMFxpCiJGZck8UwT_xHymGA_29ERtxAdQCKgBGAs/s1600/01-Asmahan-Mosleh-Mandala-Drawn-and-then-Painted-with-Color-Themes-www-designstack-co.jpg);
+}
+
+.card-details {
+ color: rgb(255, 255, 255);
+ height: 100%;
+ gap: .5em;
+ display: grid;
+ place-content: center;
+}
+
+.card-button {
+ transform: translate(-50%, 125%);
+ width: 60%;
+ border-radius: 1rem;
+ border: none;
+ background-color: #008bf8;
+ color: #fff;
+ font-size: 1rem;
+ padding: .5rem 1rem;
+ position: absolute;
+ left: 50%;
+ bottom: 0;
+ opacity: 0;
+ transition: 0.3s ease-out;
+}
+
+.text-body {
+ color: rgb(48, 24, 24);
+}
+
+/*Text*/
+.text-title {
+ font-size: 1.5em;
+ font-weight: bold;
+}
+
+/*Hover*/
+.card2:hover {
+ border-color: #008bf8;
+ box-shadow: 0 4px 18px 0 rgba(0, 0, 0, 0.25);
+}
+
+.card2:hover .card-button {
+ transform: translate(-50%, 50%);
+ opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+body{
+	line-height: 1.5;
+	font-family: 'Poppins', sans-serif;
+}
+*{
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+}
+.container{
+	max-width: 1170px;
+	margin:auto;
+}
+.row{
+	display: flex;
+	flex-wrap: wrap;
+}
+ul{
+	list-style: none;
+}
+.footer{
+	background-color: #24262b;
+    padding: 70px 0;
+}
+.footer-col{
+   width: 25%;
+   padding: 0 15px;
+}
+.footer-col h4{
+	font-size: 18px;
+	color: #ffffff;
+	text-transform: capitalize;
+	margin-bottom: 35px;
+	font-weight: 500;
+	position: relative;
+}
+.footer-col h4::before{
+	content: '';
+	position: absolute;
+	left:0;
+	bottom: -10px;
+	background-color: #e91e63;
+	height: 2px;
+	box-sizing: border-box;
+	width: 50px;
+}
+.footer-col ul li:not(:last-child){
+	margin-bottom: 10px;
+}
+.footer-col ul li a{
+	font-size: 16px;
+	text-transform: capitalize;
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: 300;
+	color: #bbbbbb;
+	display: block;
+	transition: all 0.3s ease;
+}
+.footer-col ul li a:hover{
+	color: #ffffff;
+	padding-left: 8px;
+}
+.footer-col .social-links a{
+	display: inline-block;
+	height: 40px;
+	width: 40px;
+	background-color: rgba(255,255,255,0.2);
+	margin:0 10px 10px 0;
+	text-align: center;
+	line-height: 40px;
+	border-radius: 50%;
+	color: #ffffff;
+	transition: all 0.5s ease;
+}
+.footer-col .social-links a:hover{
+	color: #24262b;
+	background-color: #ffffff;
+}
+
+/*responsive*/
+@media(max-width: 767px){
+  .footer-col{
+    width: 50%;
+    margin-bottom: 30px;
+}
+}
+@media(max-width: 574px){
+  .footer-col{
+    width: 100%;
+}
+}
+
+
+.prod{
+  background-color: rgb(214, 218, 200);
+}
+br{
+  background-color: rgb(214, 169, 157);
+}

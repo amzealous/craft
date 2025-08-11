@@ -1,0 +1,1181 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 400;
+
+}
+h4{
+  padding-top: 10px;
+}
+
+#top{
+    background-color: rgb(156, 175, 170);
+    width: 100%;
+    height: 40px;
+    position: sticky;
+    top: 60px;
+    z-index: 9999;
+}
+#get{
+    color: aliceblue;
+    text-align: center;
+    
+}
+#get:hover{
+    color: red;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    position:fixed;
+   background-color:rgb(222, 232, 206);
+   width: 100%;
+    height: 60px;
+    z-index: 999;
+  
+}
+
+/* From Uiverse.io by felipesntr */ 
+button {
+ font-size: 13px;
+ position: relative;
+ margin: auto;
+ padding: 1em 2.5em 1em 2.5em;
+ border: none;
+ background: #fff;
+ transition: all 0.1s linear;
+ box-shadow: 0 0.4em 1em rgba(0, 0, 0, 0.1);
+}
+
+button:active {
+ transform: scale(0.95);
+}
+
+button span {
+ color: #464646;
+}
+
+button .border {
+ position: absolute;
+ border: 0.15em solid #fff;
+ transition: all 0.3s 0.08s linear;
+ top: 50%;
+ left: 50%;
+ width: 9em;
+ height: 3em;
+ transform: translate(-50%, -50%);
+}
+
+button:hover .border {
+ display: block;
+ width: 9.9em;
+ height: 3.7em;
+}
+
+.full-rounded {
+ border-radius: 2em;
+}
+#query{
+  color: #2f303d;
+}
+
+
+#lu{
+  display: flex;
+  margin-left: 50px;
+  justify-content: space-around;
+  list-style: none;
+  padding: 10px;
+}
+#il{
+  padding-left: 20px;
+}
+/* From Uiverse.io by LightAndy1 */ 
+.group {
+  display: flex;
+  line-height: 28px;
+  align-items: center;
+  position: relative;
+  max-width: 190px;
+}
+
+.input {
+  font-family: "Montserrat", sans-serif;
+  width: 100%;
+  height: 45px;
+  padding-left: 2.5rem;
+  box-shadow: 0 0 0 1.5px #66ad7751, 0 0 25px -17px #000;
+  border: 0;
+  border-radius: 12px;
+  background-color: #f8f3f3;
+  outline: none;
+  color: #dcdce4;
+  transition: all 0.25s cubic-bezier(0.19, 1, 0.22, 1);
+  cursor: text;
+  z-index: 0;
+}
+
+.input::placeholder {
+  color: #bdbecb;
+}
+
+.input:hover {
+  box-shadow: 0 0 0 2.5px #2f303d, 0px 0px 25px -15px #000;
+}
+
+.input:active {
+  transform: scale(0.95);
+}
+
+.input:focus {
+  box-shadow: 0 0 0 2.5px #2f303d;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  fill: #bdbecb;
+  width: 1rem;
+  height: 1rem;
+  pointer-events: none;
+  z-index: 1;
+}
+h1{
+    text-align: center;
+    font-family: "Silkscreen", sans-serif;
+}
+.row{
+   width: 100%;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding-top: 50px;
+}
+.col{
+   padding: 20px;
+   justify-content: space-around;
+   align-items: center;
+}
+.prod{
+    height: 2200px;
+}
+
+#cra{
+  background-color: rgb(251, 243, 213);
+}
+
+
+#sec{
+  background-color: rgb(214, 218, 200);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* From Uiverse.io by dovatgabriel */ 
+.card1 {
+  position: relative;
+  width: 11.875em;
+  height: 16.5em;
+  box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 120ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 0.5em;
+  padding-bottom: 3.4em;
+  
+}
+
+.card1::after {
+  content: "Add to Cart";
+  padding-top: 1.25em;
+  padding-left: 1.25em;
+  position: absolute;
+  left: 0;
+  bottom: -60px;
+  background: #00AC7C;
+  color: #fff;
+  height: 2.5em;
+  width: 90%;
+  transition: all 80ms;
+  font-weight: 600;
+  text-transform: uppercase;
+  opacity: 0;
+  
+}
+
+.card1 .title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 1.875em;
+  font-weight: 400;
+  color: #000;
+  
+}
+
+.card1 .price {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 0.625em;
+  color: #000;
+}
+
+.card1:hover::after {
+  bottom: 0;
+  opacity: 1;
+}
+
+.card1:active {
+  transform: scale(0.98);
+}
+
+.card1:active::after {
+  content: "Added !";
+  height: 3.125em;
+}
+
+.text {
+  max-width: 55px;
+}
+
+.image1 {
+  
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-image: url(https://www.moglix.com/blog/wp-content/uploads/2020/10/blog-banner-paints-1.jpg);
+  background-size: 400px;
+}
+
+
+
+/* From Uiverse.io by dovatgabriel */ 
+.card2 {
+  position: relative;
+  width: 11.875em;
+  height: 16.5em;
+  box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 120ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 0.5em;
+  padding-bottom: 3.4em;
+  
+}
+
+.card2::after {
+  content: "Add to Cart";
+  padding-top: 1.25em;
+  padding-left: 1.25em;
+  position: absolute;
+  left: 0;
+  bottom: -60px;
+  background: #00AC7C;
+  color: #fff;
+  height: 2.5em;
+  width: 90%;
+  transition: all 80ms;
+  font-weight: 600;
+  text-transform: uppercase;
+  opacity: 0;
+  
+}
+
+.card2 .title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 1.875em;
+  font-weight: 400;
+  color: #000;
+  
+}
+
+.card2 .price {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 0.625em;
+  color: #000;
+}
+
+.card2:hover::after {
+  bottom: 0;
+  opacity: 1;
+}
+
+.card2:active {
+  transform: scale(0.98);
+}
+
+.card2:active::after {
+  content: "Added !";
+  height: 3.125em;
+}
+
+.text {
+  max-width: 55px;
+}
+
+.image2 {
+  
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-image: url(https://pics.craiyon.com/2023-12-01/vTQq1M45SPO-0mNr2IYsJg.webp);
+ background-position: center;
+ background-size: 400px;
+}
+
+
+
+
+/* From Uiverse.io by dovatgabriel */ 
+.card3 {
+  position: relative;
+  width: 11.875em;
+  height: 16.5em;
+  box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 120ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 0.5em;
+  padding-bottom: 3.4em;
+  
+}
+
+.card3::after {
+  content: "Add to Cart";
+  padding-top: 1.25em;
+  padding-left: 1.25em;
+  position: absolute;
+  left: 0;
+  bottom: -60px;
+  background: #00AC7C;
+  color: #fff;
+  height: 2.5em;
+  width: 90%;
+  transition: all 80ms;
+  font-weight: 600;
+  text-transform: uppercase;
+  opacity: 0;
+  
+}
+
+.card3 .title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 1.875em;
+  font-weight: 400;
+  color: #000;
+  
+}
+
+.card3 .price {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 0.625em;
+  color: #000;
+}
+
+.card3:hover::after {
+  bottom: 0;
+  opacity: 1;
+}
+
+.card3:active {
+  transform: scale(0.98);
+}
+
+.card3:active::after {
+  content: "Added !";
+  height: 3.125em;
+}
+
+.text {
+  max-width: 55px;
+}
+
+.image3 {
+  
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-image: url(https://th.bing.com/th/id/R.5a89374420812cfd64fe540b1e66d28d?rik=xS21MwH9M6nZXw&riu=http%3a%2f%2fwww.homenish.com%2fwp-content%2fuploads%2f2021%2f07%2fTypes-of-Varnish.jpg&ehk=3qvWf8WZDX%2f2reaa21aabxyEKiZkusV21Z65FXz%2bVlE%3d&risl=&pid=ImgRaw&r=0);
+  background-position: center;
+  background-size: 400px;
+}
+
+
+
+
+
+/* From Uiverse.io by dovatgabriel */ 
+.card4 {
+  position: relative;
+  width: 11.875em;
+  height: 16.5em;
+  box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 120ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 0.5em;
+  padding-bottom: 3.4em;
+  
+}
+
+.card4::after {
+  content: "Add to Cart";
+  padding-top: 1.25em;
+  padding-left: 1.25em;
+  position: absolute;
+  left: 0;
+  bottom: -60px;
+  background: #00AC7C;
+  color: #fff;
+  height: 2.5em;
+  width: 90%;
+  transition: all 80ms;
+  font-weight: 600;
+  text-transform: uppercase;
+  opacity: 0;
+  
+}
+
+.card4 .title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 1.875em;
+  font-weight: 400;
+  color: #000;
+  
+}
+
+.card4 .price {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 0.625em;
+  color: #000;
+}
+
+.card4:hover::after {
+  bottom: 0;
+  opacity: 1;
+}
+
+.card1:active {
+  transform: scale(0.98);
+}
+
+.card4:active::after {
+  content: "Added !";
+  height: 3.125em;
+}
+
+.text {
+  max-width: 55px;
+}
+
+.image4 {
+  
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-image: url(https://tse4.mm.bing.net/th/id/OIP.R4iU1_a-RpbhSsk1yGMffgHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+  background-position: center;
+  background-size: 400px;
+}
+
+
+
+
+
+
+/* From Uiverse.io by dovatgabriel */ 
+.card5 {
+  position: relative;
+  width: 11.875em;
+  height: 16.5em;
+  box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 120ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 0.5em;
+  padding-bottom: 3.4em;
+  
+}
+
+.card5::after {
+  content: "Add to Cart";
+  padding-top: 1.25em;
+  padding-left: 1.25em;
+  position: absolute;
+  left: 0;
+  bottom: -60px;
+  background: #00AC7C;
+  color: #fff;
+  height: 2.5em;
+  width: 90%;
+  transition: all 80ms;
+  font-weight: 600;
+  text-transform: uppercase;
+  opacity: 0;
+  
+}
+
+.card5 .title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 1.875em;
+  font-weight: 400;
+  color: #000;
+  
+}
+
+.card5 .price {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 0.625em;
+  color: #000;
+}
+
+.card5:hover::after {
+  bottom: 0;
+  opacity: 1;
+}
+
+.card5:active {
+  transform: scale(0.98);
+}
+
+.card5:active::after {
+  content: "Added !";
+  height: 3.125em;
+}
+
+.text {
+  max-width: 55px;
+}
+
+.image5 {
+  
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-image: url(https://i.etsystatic.com/20825695/r/il/a1b446/2858456320/il_1140xN.2858456320_dn4m.jpg);
+  background-size: 400px;
+}
+
+
+
+
+
+
+/* From Uiverse.io by dovatgabriel */ 
+.card6 {
+  position: relative;
+  width: 11.875em;
+  height: 16.5em;
+  box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 120ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 0.5em;
+  padding-bottom: 3.4em;
+  
+}
+
+.card6::after {
+  content: "Add to Cart";
+  padding-top: 1.25em;
+  padding-left: 1.25em;
+  position: absolute;
+  left: 0;
+  bottom: -60px;
+  background: #00AC7C;
+  color: #fff;
+  height: 2.5em;
+  width: 90%;
+  transition: all 80ms;
+  font-weight: 600;
+  text-transform: uppercase;
+  opacity: 0;
+  
+}
+
+.card6 .title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 1.875em;
+  font-weight: 400;
+  color: #000;
+  
+}
+
+.card6 .price {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 0.625em;
+  color: #000;
+}
+
+.card6:hover::after {
+  bottom: 0;
+  opacity: 1;
+}
+
+.card6:active {
+  transform: scale(0.98);
+}
+
+.card6:active::after {
+  content: "Added !";
+  height: 3.125em;
+}
+
+.text {
+  max-width: 55px;
+}
+
+.image6 {
+  
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-image: url(https://tse4.mm.bing.net/th/id/OIP.qkiKCDq_8TRqwmoy8hdl2AHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+  background-position: center;
+  background-size: 400px;
+}
+
+
+
+
+
+/* From Uiverse.io by dovatgabriel */ 
+.card7 {
+  position: relative;
+  width: 11.875em;
+  height: 16.5em;
+  box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 120ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 0.5em;
+  padding-bottom: 3.4em;
+  
+}
+
+.card7::after {
+  content: "Add to Cart";
+  padding-top: 1.25em;
+  padding-left: 1.25em;
+  position: absolute;
+  left: 0;
+  bottom: -60px;
+  background: #00AC7C;
+  color: #fff;
+  height: 2.5em;
+  width: 90%;
+  transition: all 80ms;
+  font-weight: 600;
+  text-transform: uppercase;
+  opacity: 0;
+  
+}
+
+.card7 .title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 1.875em;
+  font-weight: 400;
+  color: #000;
+  
+}
+
+.card7 .price {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 0.625em;
+  color: #000;
+}
+
+.card7:hover::after {
+  bottom: 0;
+  opacity: 1;
+}
+
+.card7:active {
+  transform: scale(0.98);
+}
+
+.card7:active::after {
+  content: "Added !";
+  height: 3.125em;
+}
+
+.text {
+  max-width: 55px;
+}
+
+.image7 {
+  
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-image: url(https://m.media-amazon.com/images/I/91VkwkrgqaL._AC_SX679_.jpg);
+  background-size: 400px;
+}
+
+
+
+
+
+
+/* From Uiverse.io by dovatgabriel */ 
+.card8 {
+  position: relative;
+  width: 11.875em;
+  height: 16.5em;
+  box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 120ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 0.5em;
+  padding-bottom: 3.4em;
+  
+}
+
+.card8::after {
+  content: "Add to Cart";
+  padding-top: 1.25em;
+  padding-left: 1.25em;
+  position: absolute;
+  left: 0;
+  bottom: -60px;
+  background: #00AC7C;
+  color: #fff;
+  height: 2.5em;
+  width: 90%;
+  transition: all 80ms;
+  font-weight: 600;
+  text-transform: uppercase;
+  opacity: 0;
+  
+}
+
+.card8 .title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 1.875em;
+  font-weight: 400;
+  color: #000;
+  
+}
+
+.card8 .price {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 0.625em;
+  color: #000;
+}
+
+.card8:hover::after {
+  bottom: 0;
+  opacity: 1;
+}
+
+.card8:active {
+  transform: scale(0.98);
+}
+
+.card8:active::after {
+  content: "Added !";
+  height: 3.125em;
+}
+
+.text {
+  max-width: 55px;
+}
+
+.image8 {
+  
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-image: url(https://tse3.mm.bing.net/th/id/OIP.6DyVhYyJD742mMTzTBqcNgHaG_?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+  background-position: bottom;
+  background-size: 400px;
+}
+
+
+
+
+
+
+/* From Uiverse.io by dovatgabriel */ 
+.card9 {
+  position: relative;
+  width: 11.875em;
+  height: 16.5em;
+  box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 120ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 0.5em;
+  padding-bottom: 3.4em;
+  
+}
+
+.card9::after {
+  content: "Add to Cart";
+  padding-top: 1.25em;
+  padding-left: 1.25em;
+  position: absolute;
+  left: 0;
+  bottom: -60px;
+  background: #00AC7C;
+  color: #fff;
+  height: 2.5em;
+  width: 90%;
+  transition: all 80ms;
+  font-weight: 600;
+  text-transform: uppercase;
+  opacity: 0;
+  
+}
+
+.card9 .title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 1.875em;
+  font-weight: 400;
+  color: #000;
+  
+}
+
+.card9 .price {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 0.625em;
+  color: #000;
+}
+
+.card9:hover::after {
+  bottom: 0;
+  opacity: 1;
+}
+
+.card9:active {
+  transform: scale(0.98);
+}
+
+.card9:active::after {
+  content: "Added !";
+  height: 3.125em;
+}
+
+.text {
+  max-width: 55px;
+}
+
+.image9 {
+  
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-image: url(https://m.media-amazon.com/images/I/81sIWxz-6KL._AC_SL1500_.jpg);
+  background-size: 400px;
+}
+
+
+
+
+
+/* From Uiverse.io by dovatgabriel */ 
+.card10 {
+  position: relative;
+  width: 11.875em;
+  height: 16.5em;
+  box-shadow: 0px 1px 13px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 120ms;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 0.5em;
+  padding-bottom: 3.4em;
+  
+}
+
+.card10::after {
+  content: "Add to Cart";
+  padding-top: 1.25em;
+  padding-left: 1.25em;
+  position: absolute;
+  left: 0;
+  bottom: -60px;
+  background: #00AC7C;
+  color: #fff;
+  height: 2.5em;
+  width: 90%;
+  transition: all 80ms;
+  font-weight: 600;
+  text-transform: uppercase;
+  opacity: 0;
+  
+}
+
+.card10 .title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 1.875em;
+  font-weight: 400;
+  color: #000;
+  
+}
+
+.card10 .price {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 0.9em;
+  position: absolute;
+  left: 0.625em;
+  bottom: 0.625em;
+  color: #000;
+}
+
+.card10:hover::after {
+  bottom: 0;
+  opacity: 1;
+}
+
+.card10:active {
+  transform: scale(0.98);
+}
+
+.card10:active::after {
+  content: "Added !";
+  height: 3.125em;
+}
+
+.text {
+  max-width: 55px;
+}
+
+.image10 {
+  
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background-image: url(https://th.bing.com/th/id/OIP.0XPPHSSRO_m6GK74YJndWQHaFD?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3);
+  background-size: 400px;
+}
+
+
+
+a{
+  text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+body{
+	line-height: 1.5;
+	font-family: 'Poppins', sans-serif;
+}
+*{
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+}
+.container{
+	max-width: 1170px;
+	margin:auto;
+}
+.row{
+	display: flex;
+	flex-wrap: wrap;
+}
+ul{
+	list-style: none;
+}
+.footer{
+	background-color: #24262b;
+    padding: 70px 0;
+}
+.footer-col{
+   width: 25%;
+   padding: 0 15px;
+}
+.footer-col h4{
+	font-size: 18px;
+	color: #ffffff;
+	text-transform: capitalize;
+	margin-bottom: 35px;
+	font-weight: 500;
+	position: relative;
+}
+.footer-col h4::before{
+	content: '';
+	position: absolute;
+	left:0;
+	bottom: -10px;
+	background-color: #e91e63;
+	height: 2px;
+	box-sizing: border-box;
+	width: 50px;
+}
+.footer-col ul li:not(:last-child){
+	margin-bottom: 10px;
+}
+.footer-col ul li a{
+	font-size: 16px;
+	text-transform: capitalize;
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: 300;
+	color: #bbbbbb;
+	display: block;
+	transition: all 0.3s ease;
+}
+.footer-col ul li a:hover{
+	color: #ffffff;
+	padding-left: 8px;
+}
+.footer-col .social-links a{
+	display: inline-block;
+	height: 40px;
+	width: 40px;
+	background-color: rgba(255,255,255,0.2);
+	margin:0 10px 10px 0;
+	text-align: center;
+	line-height: 40px;
+	border-radius: 50%;
+	color: #ffffff;
+	transition: all 0.5s ease;
+}
+.footer-col .social-links a:hover{
+	color: #24262b;
+	background-color: #ffffff;
+}
+
+/*responsive*/
+@media(max-width: 767px){
+  .footer-col{
+    width: 50%;
+    margin-bottom: 30px;
+}
+}
+@media(max-width: 574px){
+  .footer-col{
+    width: 100%;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
